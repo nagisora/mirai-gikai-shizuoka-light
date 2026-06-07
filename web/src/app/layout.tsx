@@ -72,7 +72,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 1,
-  themeColor: "#007a3d",
+  themeColor: "#1a75bc",
 };
 
 export default function RootLayout({
@@ -85,7 +85,7 @@ export default function RootLayout({
       <body
         className={`${notoSansJP.variable} ${lexendGiga.variable} font-sans antialiased bg-mirai-surface-light`}
       >
-        <NextTopLoader showSpinner={false} color="#007a3d" />
+        <NextTopLoader showSpinner={false} color="#1a75bc" />
         {children}
       </body>
     </html>

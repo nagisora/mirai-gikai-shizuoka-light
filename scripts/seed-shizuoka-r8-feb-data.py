@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 TMP = Path("/tmp/shizuoka-pdf")
 SESSION_ID = "shizuoka-r8-feb-2026"
+SESSION_SLUG = "r8-feb-2026"
 SESSION_START = "2026-02-09"
 SESSION_END = "2026-03-19"
 NOW = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace(
@@ -376,7 +377,7 @@ def bill_number_for_row(row: dict) -> str:
 def bill_id_for_row(row: dict) -> str:
     bn = bill_number_for_row(row)
     safe = bn.replace("諮問", "shomon-").replace("発議", "hatsugi-")
-    return f"shizuoka-bill-{safe}"
+    return f"shizuoka-{SESSION_SLUG}-bill-{safe}"
 
 
 def guess_tags(title: str) -> list[str]:

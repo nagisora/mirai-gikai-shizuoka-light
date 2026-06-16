@@ -51,7 +51,7 @@
 
 ```json
 {
-  "id": "550e8400-e29b-41d4-a716-446655440000",
+  "id": "shizuoka-r8-feb-2026-bill-12",
   "bill_number": "12",
   "name": "静岡市例規集の一部を改正する条例の提案について",
   "slug": null,
@@ -69,7 +69,7 @@
   "bill_contents": [
     {
       "id": "...",
-      "bill_id": "550e8400-e29b-41d4-a716-446655440000",
+      "bill_id": "shizuoka-r8-feb-2026-bill-12",
       "title": "静岡市例規集の一部を改正する条例の提案について",
       "summary": "",
       "content": "",
@@ -79,7 +79,7 @@
     },
     {
       "id": "...",
-      "bill_id": "550e8400-e29b-41d4-a716-446655440000",
+      "bill_id": "shizuoka-r8-feb-2026-bill-12",
       "title": "静岡市例規集の一部を改正する条例の提案について",
       "summary": "",
       "content": "",
@@ -91,7 +91,7 @@
   "faction_stances": [
     {
       "id": "...",
-      "bill_id": "550e8400-e29b-41d4-a716-446655440000",
+      "bill_id": "shizuoka-r8-feb-2026-bill-12",
       "faction_id": "shizuoka-faction-jimin",
       "type": "for",
       "comment": null,

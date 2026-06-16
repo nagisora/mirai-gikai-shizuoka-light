@@ -53,7 +53,10 @@ export async function POST(request: Request) {
 
     await saveRun(initialRun);
 
-    const existingBillNumbers = await getExistingBillNumbers();
+    const existingBillNumbers = await getExistingBillNumbers({
+      startDate,
+      endDate,
+    });
 
     // lightfork では Admin 側の AI 呼び出しはローカルの AI CLI (Gemini / Claude) に固定。
     // 切り替えは AI_CLI_PROVIDER 環境変数で行う。詳細は execute-ai-cli.ts を参照。

@@ -89,6 +89,7 @@ DB (`FactionStance.type`): `for` | `against` | `neutral` 等。`absent` は **�
 
 - パス: `data/{bills,factions,tags,council-sessions}/{id}.json`
 - **ファイル名と JSON の `id` は一致**
+- **議案 id は会期 slug を含める**（例: `shizuoka-r8-feb-2026-bill-46`）。`bill_number` は会期内の公式番号（`"46"`）のまま
 - スキーマ: `packages/data/src/types.ts`
 - コードから書く場合は `@mirai-gikai/data` の `save*` を使う
 - エージェントが直接 JSON を書く場合も上記スキーマ厳守

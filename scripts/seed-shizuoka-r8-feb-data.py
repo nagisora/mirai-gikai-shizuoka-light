@@ -16,6 +16,7 @@ from lib.bill_pdf_content import (  # noqa: E402
     BillPdfConfig,
     build_bill_contents,
     load_pdf_sections,
+    pdf_for_key_shizuoka_r8_feb,
 )
 DATA = ROOT / "data"
 TMP = Path("/tmp/shizuoka-pdf")
@@ -116,6 +117,11 @@ TAGS = [
 
 FACTION_IDS = [f["id"] for f in FACTIONS]
 
+HATSUGI_TITLES = {
+    "hatsugi-1": "静岡市議会委員会条例の一部改正について",
+    "hatsugi-2": "静岡市議会会議規則の一部改正について",
+}
+
 
 def download(url: str, dest: Path) -> None:
     dest.parent.mkdir(parents=True, exist_ok=True)
@@ -197,8 +203,6 @@ def merge_title(prefix: str, suffix: str) -> str:
         "について",
     ):
         return (prefix + suffix).replace("についてて", "について")
-    if suffix.startswith("关于"):
-        return prefix
     return prefix if len(prefix) >= len(suffix) else suffix
 
 
@@ -448,14 +452,10 @@ def main() -> None:
     layout = pdf_text(TMP / "r802-result.pdf", layout=True)
     rows = parse_results(layout)
 
-    title_overrides = {
-        "hatsugi-1": "静岡市議会委員会条例の一部改正について",
-        "hatsugi-2": "静岡市議会会議規則の一部改正について",
-    }
     cleaned_rows = []
     for row in rows:
         if "番号議案名" in row["title"]:
-            row["title"] = title_overrides.get(row["key"], row["title"])
+            row["title"] = HATSUGI_TITLES.get(row["key"], row["title"])
         cleaned_rows.append(row)
     rows = cleaned_rows
 
@@ -468,11 +468,7 @@ def main() -> None:
     )
     pdf_sections = load_pdf_sections(pdf_config)
 
-    # 発議は結果 PDF にのみ存在する場合のフォールバック
-    for extra_key, extra_title in {
-        "hatsugi-1": "静岡市議会委員会条例の一部改正について",
-        "hatsugi-2": "静岡市議会会議規則の一部改正について",
-    }.items():
+    for extra_key, extra_title in HATSUGI_TITLES.items():
         if not any(r["key"] == extra_key for r in rows):
             rows.append(
                 {
@@ -532,7 +528,7 @@ def main() -> None:
     stances_count = 0
     for row in rows:
         key = row["key"]
-        title = title_overrides.get(key) or titles.get(key, row["title"])
+        title = HATSUGI_TITLES.get(key) or titles.get(key, row["title"])
         title = re.sub(r"\s+", "", title)
         if len(title) < 4 or title in ("て", "いて", "案"):
             title = titles.get(key, row["title"])
@@ -565,7 +561,7 @@ def main() -> None:
             "submitted_date": f"{SESSION_START}T00:00:00.000Z",
             "thumbnail_url": None,
             "share_thumbnail_url": None,
-            "pdf_url": f"{PDF_BASE}2gatsumaru2r.pdf",
+            "pdf_url": f"{PDF_BASE}{pdf_for_key_shizuoka_r8_feb(key)}",
             "tag_ids": guess_tags(title),
             "bill_contents": build_bill_contents(
                 bill_id=bill_id,

@@ -374,8 +374,8 @@ def apply_contents_to_bill(
     now: str,
 ) -> bool:
     key = bill_key_from_number(bill["bill_number"])
-    section = sections.get(key)
-    contents = build_bill_contents(
+    bill["pdf_url"] = f"{config.pdf_base}{pdf_for_key_shizuoka_r8_feb(key)}"
+    bill["bill_contents"] = build_bill_contents(
         bill_id=bill["id"],
         bill_number=bill["bill_number"],
         display_name=bill["name"],
@@ -383,6 +383,5 @@ def apply_contents_to_bill(
         config=config,
         now=now,
     )
-    bill["bill_contents"] = contents
     bill["updated_at"] = now
-    return section is not None
+    return key in sections

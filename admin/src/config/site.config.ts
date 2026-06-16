@@ -10,15 +10,8 @@ export const siteConfig = {
   councilBillsDetailUrl: "https://www.city.shizuoka.lg.jp/gikai/p008297.html",
   councilFactionExamples:
     "自由民主党静岡市議会議員団、志政会、公明党静岡市議会、日本共産党静岡市議会議員団、静岡市議会立憲民主党、創生静岡、チェンジングしずおかプロジェクト、緑の党グリーンズジャパン",
-  /**
-   * 表示切り替えフラグ
-   * Fork 先で各トグルを切り替えて利用してください。
-   */
   features: {
-    /**
-     * 名古屋市公式サイトからの取り込み機能（議案・定例会）
-     * 名古屋市版以外では false にしてください。
-     */
+    /** 名古屋市公式取り込み UI（名古屋版以外は false） */
     showOfficialImport: false as boolean,
   },
 } as const;

@@ -9,7 +9,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from lib.bill_pdf_content import BillPdfConfig, apply_contents_to_bill, load_pdf_sections  # noqa: E402
+from lib.bill_pdf_content import (  # noqa: E402
+    BillPdfConfig,
+    apply_contents_to_bill,
+    bill_key_from_number,
+    load_pdf_sections,
+    pdf_for_key_shizuoka_r8_feb,
+)
 
 BILLS_DIR = ROOT / "data" / "bills"
 SESSION_ID = "shizuoka-r8-feb-2026"
@@ -52,14 +58,27 @@ def main() -> None:
         tmp_dir=Path("/tmp/shizuoka-pdf-enrich"),
     )
     sections = load_pdf_sections(config)
-    updated = skipped = no_pdf = 0
+    updated = skipped = no_pdf = url_fixed = 0
 
     paths = sorted(BILLS_DIR.glob("shizuoka-r8-feb-2026-bill-*.json"))
     for path in paths:
         bill = json.loads(path.read_text(encoding="utf-8"))
         if bill.get("council_session_id") != SESSION_ID:
             continue
+
+        key = bill_key_from_number(bill["bill_number"])
+        pdf_url = f"{PDF_BASE}{pdf_for_key_shizuoka_r8_feb(key)}"
+        changed = bill.get("pdf_url") != pdf_url
+        if changed:
+            bill["pdf_url"] = pdf_url
+            url_fixed += 1
+
         if not needs_reenrich(bill):
+            if changed:
+                path.write_text(
+                    json.dumps(bill, ensure_ascii=False, indent=2) + "\n",
+                    encoding="utf-8",
+                )
             skipped += 1
             continue
 
@@ -79,6 +98,7 @@ def main() -> None:
                 "pdf_sections": len(sections),
                 "updated_from_pdf": updated,
                 "fallback_no_pdf": no_pdf,
+                "pdf_url_fixed": url_fixed,
                 "skipped_already_filled": skipped,
                 "total_bills": len(paths),
             },

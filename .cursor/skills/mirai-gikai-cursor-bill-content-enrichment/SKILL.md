@@ -7,7 +7,7 @@ description: Fills or updates bill_contents (normal/hard summary and Markdown) i
 
 Admin の **AIコンテンツ補完**相当。既存議案の `bill_contents` だけを更新する。
 
-> **新規定例会の初回登録**は [mirai-gikai-cursor-session-seeding](../mirai-gikai-cursor-session-seeding/SKILL.md) を使う（メタデータ + コンテンツを一括）。
+> **新規定例会の初回登録**は [mirai-gikai-cursor-session-seeding](../mirai-gikai-cursor-session-seeding/SKILL.md) を使う（メタデータ + コンテンツを一括）。seed 後の **全議案 AI 整形**も session-seeding のステップ5で行う。本スキルは公開後の個別修正や、特定議案だけ content を差し替えるときに使う。
 
 ## スキル使い分け
 

@@ -25,8 +25,8 @@
       "summary": "",
       "content": "",
       "difficulty_level": "normal",
-      "created_at": "2026-06-16T11:58:59Z",
-      "updated_at": "2026-06-16T11:58:59Z"
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
     },
     {
       "id": "shizuoka-bill-63-content-hard",
@@ -35,8 +35,8 @@
       "summary": "",
       "content": "",
       "difficulty_level": "hard",
-      "created_at": "2026-06-16T11:58:59Z",
-      "updated_at": "2026-06-16T11:58:59Z"
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
     }
   ],
   "faction_stances": [
@@ -46,8 +46,8 @@
       "faction_id": "shizuoka-faction-jimin",
       "type": "for",
       "comment": null,
-      "created_at": "2026-06-16T11:58:59Z",
-      "updated_at": "2026-06-16T11:58:59Z"
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
     },
     {
       "id": "shizuoka-bill-63-stance-shizuoka-faction-shiseikai",
@@ -55,8 +55,8 @@
       "faction_id": "shizuoka-faction-shiseikai",
       "type": "for",
       "comment": null,
-      "created_at": "2026-06-16T11:58:59Z",
-      "updated_at": "2026-06-16T11:58:59Z"
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
     },
     {
       "id": "shizuoka-bill-63-stance-shizuoka-faction-komei",
@@ -64,8 +64,8 @@
       "faction_id": "shizuoka-faction-komei",
       "type": "for",
       "comment": null,
-      "created_at": "2026-06-16T11:58:59Z",
-      "updated_at": "2026-06-16T11:58:59Z"
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
     },
     {
       "id": "shizuoka-bill-63-stance-shizuoka-faction-kyosan",
@@ -73,8 +73,8 @@
       "faction_id": "shizuoka-faction-kyosan",
       "type": "against",
       "comment": null,
-      "created_at": "2026-06-16T11:58:59Z",
-      "updated_at": "2026-06-16T11:58:59Z"
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
     },
     {
       "id": "shizuoka-bill-63-stance-shizuoka-faction-rikken",
@@ -82,8 +82,8 @@
       "faction_id": "shizuoka-faction-rikken",
       "type": "for",
       "comment": null,
-      "created_at": "2026-06-16T11:58:59Z",
-      "updated_at": "2026-06-16T11:58:59Z"
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
     },
     {
       "id": "shizuoka-bill-63-stance-shizuoka-faction-sosei",
@@ -91,8 +91,8 @@
       "faction_id": "shizuoka-faction-sosei",
       "type": "for",
       "comment": null,
-      "created_at": "2026-06-16T11:58:59Z",
-      "updated_at": "2026-06-16T11:58:59Z"
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
     },
     {
       "id": "shizuoka-bill-63-stance-shizuoka-faction-changing",
@@ -100,8 +100,8 @@
       "faction_id": "shizuoka-faction-changing",
       "type": "for",
       "comment": null,
-      "created_at": "2026-06-16T11:58:59Z",
-      "updated_at": "2026-06-16T11:58:59Z"
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
     },
     {
       "id": "shizuoka-bill-63-stance-shizuoka-faction-green",
@@ -109,10 +109,10 @@
       "faction_id": "shizuoka-faction-green",
       "type": "for",
       "comment": null,
-      "created_at": "2026-06-16T11:58:59Z",
-      "updated_at": "2026-06-16T11:58:59Z"
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
     }
   ],
-  "created_at": "2026-06-16T11:58:59Z",
-  "updated_at": "2026-06-16T11:58:59Z"
+  "created_at": "2026-06-16T12:00:09Z",
+  "updated_at": "2026-06-16T12:00:09Z"
 }

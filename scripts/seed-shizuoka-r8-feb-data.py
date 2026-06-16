@@ -194,10 +194,36 @@ def merge_title(prefix: str, suffix: str) -> str:
     return prefix if len(prefix) >= len(suffix) else suffix
 
 
+def extract_vote_row(text: str) -> dict | None:
+    if not re.search(r"[○×△]", text):
+        return None
+    result_m = re.search(r"(可決|否決|同意|賛成|不採択)", text)
+    if not result_m:
+        return None
+    result = result_m.group(1)
+    note_m = re.search(
+        r"(全会一致|賛成多数|賛成少数|原案可決|修正可決|承認|採択|趣旨採択|不採択)",
+        text,
+    )
+    note = note_m.group(1) if note_m else None
+    title = text.split(result)[0].strip()
+    title = re.sub(r"\s{2,}.*", "", title).strip()
+    title = title.replace("【修正案】", "").replace("【原案】", "").strip()
+    return {
+        "title": title,
+        "result": result,
+        "note": note,
+        "votes": parse_votes(text),
+        "is_genan": "原案" in text,
+        "is_shusei": "修正案" in text,
+    }
+
+
 def parse_results(layout_text: str) -> list[dict]:
     lines = layout_text.splitlines()
     rows: list[dict] = []
     pending_prefix = ""
+    seen_keys: set[str] = set()
 
     for i, line in enumerate(lines):
         stripped = line.strip()
@@ -219,7 +245,7 @@ def parse_results(layout_text: str) -> list[dict]:
             result_m = re.search(r"(可決|否決|同意|賛成|不採択)", rest)
             result = result_m.group(1) if result_m else "可決"
             note_m = re.search(
-                r"(全会一致|賛成多数|原案可決|修正可決|承認|採択|趣旨採択|不採択)",
+                r"(全会一致|賛成多数|賛成少数|原案可決|修正可決|承認|採択|趣旨採択|不採択)",
                 rest,
             )
             note = note_m.group(1) if note_m else None
@@ -256,6 +282,65 @@ def parse_results(layout_text: str) -> list[dict]:
                     else "gigi",
                 }
             )
+            seen_keys.add(key)
+            continue
+
+        bare = re.match(r"^(?:諮問第|議案第|発議第)(\d+)号\s*$", stripped)
+        if bare:
+            num = bare.group(1)
+            prefix = stripped.split("第")[0]
+            if prefix.startswith("諮問"):
+                key = f"shomon-{num}"
+            elif prefix.startswith("発議"):
+                key = f"hatsugi-{num}"
+            else:
+                key = num
+            if key in seen_keys:
+                continue
+
+            candidates: list[dict] = []
+            for j in range(max(0, i - 3), min(len(lines), i + 4)):
+                merged = merge_title(
+                    lines[j - 1].strip() if j > 0 else "",
+                    lines[j].strip(),
+                )
+                vote_row = extract_vote_row(merged)
+                if vote_row:
+                    candidates.append(vote_row)
+
+            chosen = None
+            for c in candidates:
+                if c["is_genan"] and c["result"] in ("可決", "賛成", "同意"):
+                    chosen = c
+                    break
+            if chosen is None:
+                for c in candidates:
+                    if c["result"] in ("可決", "賛成", "同意"):
+                        chosen = c
+                        break
+            if chosen is None and candidates:
+                chosen = candidates[-1]
+            if chosen is None:
+                continue
+
+            note = chosen["note"]
+            if chosen["is_genan"]:
+                note = "原案可決"
+            elif chosen["is_shusei"]:
+                note = "修正可決" if chosen["result"] in ("可決", "賛成") else note
+
+            rows.append(
+                {
+                    "key": key,
+                    "bill_number": num,
+                    "title": chosen["title"],
+                    "result": chosen["result"],
+                    "note": note,
+                    "votes": chosen["votes"],
+                    "kind": key.split("-")[0] if "-" in key else "gigi",
+                }
+            )
+            seen_keys.add(key)
             continue
 
         if (

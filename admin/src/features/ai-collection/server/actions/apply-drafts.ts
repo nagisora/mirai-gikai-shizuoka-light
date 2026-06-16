@@ -15,6 +15,7 @@ import {
   findFactionByName,
   type FactionRecord,
 } from "../utils/faction-matching";
+import { filterBillsByPublishedPeriod } from "../loaders/get-bills-in-period";
 import { loadRun } from "../utils/storage";
 
 type ApplyDraftsInput = {
@@ -73,7 +74,12 @@ export async function applyDrafts(
       display_name: f.display_name,
       alternative_names: f.alternative_names,
     }));
-    const billsByNumber = new Map(allBills.map((b) => [b.bill_number, b]));
+    const periodBills = filterBillsByPublishedPeriod(
+      allBills,
+      run.startDate,
+      run.endDate
+    );
+    const billsByNumber = new Map(periodBills.map((b) => [b.bill_number, b]));
     const billsById = new Map(allBills.map((b) => [b.id, b]));
 
     const billIdMap = new Map<string, string>();

@@ -1,0 +1,14 @@
+{
+  "id": "shizuoka-faction-komei",
+  "name": "公明党静岡市議会",
+  "display_name": "公明党",
+  "alternative_names": [
+    "公明党静岡市議会",
+    "公明党"
+  ],
+  "sort_order": 3,
+  "logo_url": null,
+  "is_active": true,
+  "created_at": "2026-06-16T12:00:09Z",
+  "updated_at": "2026-06-16T12:00:09Z"
+}

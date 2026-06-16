@@ -6,6 +6,10 @@ node_modules
 .claude/worktrees
 *.local.json
 
+# python
+__pycache__/
+*.py[cod]
+
 # env files
 .env
 .env.*

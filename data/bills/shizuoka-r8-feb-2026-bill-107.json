@@ -1,0 +1,118 @@
+{
+  "id": "shizuoka-r8-feb-2026-bill-107",
+  "bill_number": "107",
+  "name": "静岡市精神障害者地域生活支援センター条例の廃止について",
+  "slug": null,
+  "status": "approved",
+  "status_note": null,
+  "publish_status": "published",
+  "council_session_id": "shizuoka-r8-feb-2026",
+  "is_featured": false,
+  "published_at": "2026-02-09T00:00:00.000Z",
+  "submitted_date": "2026-02-09T00:00:00.000Z",
+  "thumbnail_url": null,
+  "share_thumbnail_url": null,
+  "pdf_url": "https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru12.pdf",
+  "tag_ids": [
+    "shizuoka-tag-welfare",
+    "shizuoka-tag-governance"
+  ],
+  "bill_contents": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-107-content-normal",
+      "bill_id": "shizuoka-r8-feb-2026-bill-107",
+      "title": "精神障害者地域生活支援センターのルールをやめる件",
+      "summary": "精神障害者地域生活支援センターのルールをやめる件に関する議案。静岡市精神障害者地域生活支援センター条例を廃止する条例を次のように定める。",
+      "content": "## この議案は何？\n\n精神障害者地域生活支援センターのルールをやめる件に関する議案です。\n\n## 内容\n\n静岡市精神障害者地域生活支援センター条例を廃止する条例を次のように定める。\n\n静岡市精神障害者地域生活支援センター条例を廃止する条例静岡市精神障害者地域生活支援センター条例（平成16年静岡市条例第76号）は、廃止する。\n附 則この条例は、令和8年4月1日から施行する。\n\n## いつから？\n\n- 令和8年4月1日から施行\n\n## 審議の結果\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**可決**（賛成多数。**日本共産党・緑の党**：反対）しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru12.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "normal",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-107-content-hard",
+      "bill_id": "shizuoka-r8-feb-2026-bill-107",
+      "title": "静岡市精神障害者地域生活支援センター条例の廃止について",
+      "summary": "静岡市精神障害者地域生活支援センター条例の廃止について。静岡市精神障害者地域生活支援センター条例を廃止する条例を次のように定める。",
+      "content": "## 概要\n\n本議案は、静岡市条例の制定・改正または廃止に関するもので、市議会の議決を求めるものです。\n\n## 議案の内容\n\n静岡市精神障害者地域生活支援センター条例を廃止する条例を次のように定める。\n\n静岡市精神障害者地域生活支援センター条例を廃止する条例静岡市精神障害者地域生活支援センター条例（平成16年静岡市条例第76号）は、廃止する。\n附 則この条例は、令和8年4月1日から施行する。\n\n## 審議\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**可決**（賛成多数。**日本共産党・緑の党**：反対）しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru12.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "hard",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    }
+  ],
+  "faction_stances": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-107-stance-shizuoka-faction-jimin",
+      "bill_id": "shizuoka-r8-feb-2026-bill-107",
+      "faction_id": "shizuoka-faction-jimin",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-107-stance-shizuoka-faction-shiseikai",
+      "bill_id": "shizuoka-r8-feb-2026-bill-107",
+      "faction_id": "shizuoka-faction-shiseikai",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-107-stance-shizuoka-faction-komei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-107",
+      "faction_id": "shizuoka-faction-komei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-107-stance-shizuoka-faction-kyosan",
+      "bill_id": "shizuoka-r8-feb-2026-bill-107",
+      "faction_id": "shizuoka-faction-kyosan",
+      "type": "against",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-107-stance-shizuoka-faction-rikken",
+      "bill_id": "shizuoka-r8-feb-2026-bill-107",
+      "faction_id": "shizuoka-faction-rikken",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-107-stance-shizuoka-faction-sosei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-107",
+      "faction_id": "shizuoka-faction-sosei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-107-stance-shizuoka-faction-changing",
+      "bill_id": "shizuoka-r8-feb-2026-bill-107",
+      "faction_id": "shizuoka-faction-changing",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-107-stance-shizuoka-faction-green",
+      "bill_id": "shizuoka-r8-feb-2026-bill-107",
+      "faction_id": "shizuoka-faction-green",
+      "type": "against",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    }
+  ],
+  "created_at": "2026-06-16T12:00:09Z",
+  "updated_at": "2026-06-16T13:03:52Z"
+}

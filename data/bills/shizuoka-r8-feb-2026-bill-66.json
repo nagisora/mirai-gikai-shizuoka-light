@@ -1,0 +1,117 @@
+{
+  "id": "shizuoka-r8-feb-2026-bill-66",
+  "bill_number": "66",
+  "name": "静岡市基本計画について",
+  "slug": null,
+  "status": "approved",
+  "status_note": null,
+  "publish_status": "published",
+  "council_session_id": "shizuoka-r8-feb-2026",
+  "is_featured": false,
+  "published_at": "2026-02-09T00:00:00.000Z",
+  "submitted_date": "2026-02-09T00:00:00.000Z",
+  "thumbnail_url": null,
+  "share_thumbnail_url": null,
+  "pdf_url": "https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru5r.pdf",
+  "tag_ids": [
+    "shizuoka-tag-governance"
+  ],
+  "bill_contents": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-66-content-normal",
+      "bill_id": "shizuoka-r8-feb-2026-bill-66",
+      "title": "基本計画",
+      "summary": "基本計画に関する議案。静岡市自治基本条例（平成17年静岡市条例第1号）第15条第1項の規定に基づき、静岡市基本計画（令和4年12月16日策定）を廃止し、新たに静岡市基本計画を別冊のとおり定める。",
+      "content": "## この議案は何？\n\n基本計画に関する議案です。\n\n## 内容\n\n市の上位計画（基本構想・基本計画）を定め、まちづくりの方向性を示す議案です。\n\n## 審議の結果\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**可決**（賛成多数。**日本共産党・緑の党**：反対）しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru5r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "normal",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-66-content-hard",
+      "bill_id": "shizuoka-r8-feb-2026-bill-66",
+      "title": "静岡市基本計画について",
+      "summary": "静岡市基本計画について。静岡市自治基本条例（平成17年静岡市条例第1号）第15条第1項の規定に基づき、静岡市基本計画（令和4年12月16日策定）を廃止し、新たに静岡市基本計画を別冊のとおり定める。",
+      "content": "## 概要\n\n本議案は、市の基本構想または基本計画に関するもので、市議会の議決を求めるものです。\n\n## 議案の内容\n\n静岡市自治基本条例（平成17年静岡市条例第1号）第15条第1項の規定に基づき、静岡市基本計画（令和4年12月16日策定）を廃止し、新たに静岡市基本計画を別冊のとおり定める。\n\n## 審議\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**可決**（賛成多数。**日本共産党・緑の党**：反対）しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru5r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "hard",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    }
+  ],
+  "faction_stances": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-66-stance-shizuoka-faction-jimin",
+      "bill_id": "shizuoka-r8-feb-2026-bill-66",
+      "faction_id": "shizuoka-faction-jimin",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-66-stance-shizuoka-faction-shiseikai",
+      "bill_id": "shizuoka-r8-feb-2026-bill-66",
+      "faction_id": "shizuoka-faction-shiseikai",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-66-stance-shizuoka-faction-komei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-66",
+      "faction_id": "shizuoka-faction-komei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-66-stance-shizuoka-faction-kyosan",
+      "bill_id": "shizuoka-r8-feb-2026-bill-66",
+      "faction_id": "shizuoka-faction-kyosan",
+      "type": "against",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-66-stance-shizuoka-faction-rikken",
+      "bill_id": "shizuoka-r8-feb-2026-bill-66",
+      "faction_id": "shizuoka-faction-rikken",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-66-stance-shizuoka-faction-sosei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-66",
+      "faction_id": "shizuoka-faction-sosei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-66-stance-shizuoka-faction-changing",
+      "bill_id": "shizuoka-r8-feb-2026-bill-66",
+      "faction_id": "shizuoka-faction-changing",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-66-stance-shizuoka-faction-green",
+      "bill_id": "shizuoka-r8-feb-2026-bill-66",
+      "faction_id": "shizuoka-faction-green",
+      "type": "against",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    }
+  ],
+  "created_at": "2026-06-16T12:00:09Z",
+  "updated_at": "2026-06-16T13:03:52Z"
+}

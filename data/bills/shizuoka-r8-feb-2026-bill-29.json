@@ -1,0 +1,117 @@
+{
+  "id": "shizuoka-r8-feb-2026-bill-29",
+  "bill_number": "29",
+  "name": "静岡市事務分掌条例の一部改正について",
+  "slug": null,
+  "status": "approved",
+  "status_note": null,
+  "publish_status": "published",
+  "council_session_id": "shizuoka-r8-feb-2026",
+  "is_featured": false,
+  "published_at": "2026-02-09T00:00:00.000Z",
+  "submitted_date": "2026-02-09T00:00:00.000Z",
+  "thumbnail_url": null,
+  "share_thumbnail_url": null,
+  "pdf_url": "https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf",
+  "tag_ids": [
+    "shizuoka-tag-governance"
+  ],
+  "bill_contents": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-29-content-normal",
+      "bill_id": "shizuoka-r8-feb-2026-bill-29",
+      "title": "事務分掌のルールを変える件",
+      "summary": "事務分掌のルールを変える件に関する議案。静岡市事務分掌条例の一部を改正する条例を次のように定める。",
+      "content": "## この議案は何？\n\n事務分掌のルールを変える件に関する議案です。\n\n## 内容\n\n静岡市事務分掌条例の一部を改正する条例を次のように定める。\n\n静岡市事務分掌条例の一部を改正する条例静岡市事務分掌条例（平成16年静岡市条例第97号）の一部を次のように改正する。\n\n## いつから？\n\n- 施行期日）この条例は、令和8年4月1日から施行する\n- 令和8年4月1日から施行\n\n## 審議の結果\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**可決**（賛成多数。**チェンジング・緑の党**：反対）しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "normal",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-29-content-hard",
+      "bill_id": "shizuoka-r8-feb-2026-bill-29",
+      "title": "静岡市事務分掌条例の一部改正について",
+      "summary": "静岡市事務分掌条例の一部改正について。静岡市事務分掌条例の一部を改正する条例を次のように定める。",
+      "content": "## 概要\n\n本議案は、静岡市条例の制定・改正または廃止に関するもので、市議会の議決を求めるものです。\n\n## 議案の内容\n\n静岡市事務分掌条例の一部を改正する条例を次のように定める。\n\n静岡市事務分掌条例の一部を改正する条例静岡市事務分掌条例（平成16年静岡市条例第97号）の一部を次のように改正する。\n第1条中市民局の事務分掌を削る。\n第1条中「観光交流文化局」を「観光文化・市民局」に改め、同条観光文化・市民局の事務分掌中（4）を（8）とし、\n（3）の次に次のように加える。\n（4）市民活動の推進、市民との協働及び市民参画に関する事項\n（5）人権に関する事項\n（6）生涯学習に関する事項\n（7）市民生活に関する事項\n附則\n（施行期日）\nこの条例は、令和8年4月1日から施行する。\n（静岡市男女共同参画推進条例の一部改正）\n静岡市男女共同参画推進条例（平成15年静岡市条例第112号）の一部を次のように改正する。\n第30条中「市民局」を「観光文化・市民局」に改める。\n（静岡市多文化共生のまち推進条例の一部改正）\n静岡市多文化共生のまち推進条例（令和4年静岡市条例第27号）の一部を次のように改正する。\n第18条中「観光交流文化局」を「観光文化・市民局」に改める。\n（静岡市市民活動の促進に関する条例の一部改正）\n静岡市市民活動の促進に関する条例（平成19年静岡市条例第13号）の一部を次のように改正する。\n第15条中「市民局」を「観光文化・市民局」に改める。\n（静岡市創造及び交流によりまちの活力を生み出す文化の振興に関する条例の一部改正）\n静岡市創造及び交流によりまちの活力を生み出す文化の振興に関する条例（平成28年静岡市条例第21号）の一部を次のように改正する。\n第26条中「観光交流文化局」を「観光文化・市民局」に改める。\n\n## 審議\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**可決**（賛成多数。**チェンジング・緑の党**：反対）しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "hard",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    }
+  ],
+  "faction_stances": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-29-stance-shizuoka-faction-jimin",
+      "bill_id": "shizuoka-r8-feb-2026-bill-29",
+      "faction_id": "shizuoka-faction-jimin",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-29-stance-shizuoka-faction-shiseikai",
+      "bill_id": "shizuoka-r8-feb-2026-bill-29",
+      "faction_id": "shizuoka-faction-shiseikai",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-29-stance-shizuoka-faction-komei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-29",
+      "faction_id": "shizuoka-faction-komei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-29-stance-shizuoka-faction-kyosan",
+      "bill_id": "shizuoka-r8-feb-2026-bill-29",
+      "faction_id": "shizuoka-faction-kyosan",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-29-stance-shizuoka-faction-rikken",
+      "bill_id": "shizuoka-r8-feb-2026-bill-29",
+      "faction_id": "shizuoka-faction-rikken",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-29-stance-shizuoka-faction-sosei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-29",
+      "faction_id": "shizuoka-faction-sosei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-29-stance-shizuoka-faction-changing",
+      "bill_id": "shizuoka-r8-feb-2026-bill-29",
+      "faction_id": "shizuoka-faction-changing",
+      "type": "against",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-29-stance-shizuoka-faction-green",
+      "bill_id": "shizuoka-r8-feb-2026-bill-29",
+      "faction_id": "shizuoka-faction-green",
+      "type": "against",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    }
+  ],
+  "created_at": "2026-06-16T12:00:09Z",
+  "updated_at": "2026-06-16T13:03:52Z"
+}

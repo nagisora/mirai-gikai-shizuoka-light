@@ -1,0 +1,117 @@
+{
+  "id": "shizuoka-r8-feb-2026-bill-32",
+  "bill_number": "32",
+  "name": "静岡市火入れに関する条例の一部改正について",
+  "slug": null,
+  "status": "approved",
+  "status_note": null,
+  "publish_status": "published",
+  "council_session_id": "shizuoka-r8-feb-2026",
+  "is_featured": false,
+  "published_at": "2026-02-09T00:00:00.000Z",
+  "submitted_date": "2026-02-09T00:00:00.000Z",
+  "thumbnail_url": null,
+  "share_thumbnail_url": null,
+  "pdf_url": "https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf",
+  "tag_ids": [
+    "shizuoka-tag-governance"
+  ],
+  "bill_contents": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-32-content-normal",
+      "bill_id": "shizuoka-r8-feb-2026-bill-32",
+      "title": "火入れに関するのルールを変える件",
+      "summary": "火入れに関するのルールを変える件に関する議案。静岡市火入れに関する条例の一部を改正する条例を次のように定める。",
+      "content": "## この議案は何？\n\n火入れに関するのルールを変える件に関する議案です。\n\n## 内容\n\n静岡市火入れに関する条例の一部を改正する条例を次のように定める。\n\n静岡市火入れに関する条例の一部を改正する条例静岡市火入れに関する条例（平成15年静岡市条例第209号）の一部を次のように改正する。\n第12条第1項中「、異常乾燥注意報」を「及び乾燥注意報が発表され、\n」に改め、\n「火災警報」\nの次に「、林野火災注意報及び林野火災警報」を加え、同条第2項中「前項に規定する注意報若しくは警報」を「強風注意報及び乾燥注意報が発表され、若しくは火災警報、林野火災注意報及び林野火災警報」に改める。\n附 則この条例は、令和8年3月1日から施行する。\n\n## いつから？\n\n- 令和8年3月1日から施行\n\n## 審議の結果\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**全会一致可決**しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "normal",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-32-content-hard",
+      "bill_id": "shizuoka-r8-feb-2026-bill-32",
+      "title": "静岡市火入れに関する条例の一部改正について",
+      "summary": "静岡市火入れに関する条例の一部改正について。静岡市火入れに関する条例の一部を改正する条例を次のように定める。",
+      "content": "## 概要\n\n本議案は、静岡市条例の制定・改正または廃止に関するもので、市議会の議決を求めるものです。\n\n## 議案の内容\n\n静岡市火入れに関する条例の一部を改正する条例を次のように定める。\n\n静岡市火入れに関する条例の一部を改正する条例静岡市火入れに関する条例（平成15年静岡市条例第209号）の一部を次のように改正する。\n第12条第1項中「、異常乾燥注意報」を「及び乾燥注意報が発表され、\n」に改め、\n「火災警報」\nの次に「、林野火災注意報及び林野火災警報」を加え、同条第2項中「前項に規定する注意報若しくは警報」を「強風注意報及び乾燥注意報が発表され、若しくは火災警報、林野火災注意報及び林野火災警報」に改める。\n附 則この条例は、令和8年3月1日から施行する。\n\n## 審議\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**全会一致可決**しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "hard",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    }
+  ],
+  "faction_stances": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-32-stance-shizuoka-faction-jimin",
+      "bill_id": "shizuoka-r8-feb-2026-bill-32",
+      "faction_id": "shizuoka-faction-jimin",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-32-stance-shizuoka-faction-shiseikai",
+      "bill_id": "shizuoka-r8-feb-2026-bill-32",
+      "faction_id": "shizuoka-faction-shiseikai",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-32-stance-shizuoka-faction-komei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-32",
+      "faction_id": "shizuoka-faction-komei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-32-stance-shizuoka-faction-kyosan",
+      "bill_id": "shizuoka-r8-feb-2026-bill-32",
+      "faction_id": "shizuoka-faction-kyosan",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-32-stance-shizuoka-faction-rikken",
+      "bill_id": "shizuoka-r8-feb-2026-bill-32",
+      "faction_id": "shizuoka-faction-rikken",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-32-stance-shizuoka-faction-sosei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-32",
+      "faction_id": "shizuoka-faction-sosei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-32-stance-shizuoka-faction-changing",
+      "bill_id": "shizuoka-r8-feb-2026-bill-32",
+      "faction_id": "shizuoka-faction-changing",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-32-stance-shizuoka-faction-green",
+      "bill_id": "shizuoka-r8-feb-2026-bill-32",
+      "faction_id": "shizuoka-faction-green",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    }
+  ],
+  "created_at": "2026-06-16T12:00:09Z",
+  "updated_at": "2026-06-16T13:03:52Z"
+}

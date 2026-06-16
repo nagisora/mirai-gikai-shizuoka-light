@@ -1,0 +1,117 @@
+{
+  "id": "shizuoka-r8-feb-2026-bill-41",
+  "bill_number": "41",
+  "name": "工事請負契約の変更について",
+  "slug": null,
+  "status": "approved",
+  "status_note": null,
+  "publish_status": "published",
+  "council_session_id": "shizuoka-r8-feb-2026",
+  "is_featured": false,
+  "published_at": "2026-02-09T00:00:00.000Z",
+  "submitted_date": "2026-02-09T00:00:00.000Z",
+  "thumbnail_url": null,
+  "share_thumbnail_url": null,
+  "pdf_url": "https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf",
+  "tag_ids": [
+    "shizuoka-tag-infrastructure"
+  ],
+  "bill_contents": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-41-content-normal",
+      "bill_id": "shizuoka-r8-feb-2026-bill-41",
+      "title": "工事請負の契約変更",
+      "summary": "工事請負の契約変更に関する議案。令和7年度清市道債第3号葛沢線（仮称葛沢大橋）橋梁下部工工事（その2）の請負契約を次のとおり変更する。",
+      "content": "## この議案は何？\n\n工事請負の契約変更に関する議案です。\n\n## 主な内容\n\n\n\n- **場所**: 静岡市 清水区葛沢、土 地内変更前契約金額295，900，000円変更後契約金額317，193，800円橋脚基礎の施工にあたり、\n\n## 審議の結果\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**全会一致可決**しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "normal",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-41-content-hard",
+      "bill_id": "shizuoka-r8-feb-2026-bill-41",
+      "title": "工事請負契約の変更について",
+      "summary": "工事請負契約の変更について。令和7年度清市道債第3号葛沢線（仮称葛沢大橋）橋梁下部工工事（その2）の請負契約を次のとおり変更する。",
+      "content": "## 概要\n\n本議案は、市が締結または変更する工事・委託契約に関するものです。\n\n## 議案の内容\n\n令和7年度清市道債第3号葛沢線（仮称葛沢大橋）橋梁下部工工事（その2）の請負契約を次のとおり変更する。\n\n令和7年度清市道債第3号葛沢線（仮称葛沢大橋）橋梁下部工工事（その2）\n工事延長8.6ｍ橋長100ｍ全幅8.2ｍＲＣ橋脚工（Ｔ型橋脚）\n1基ニューマチックケーソン基礎工1基工事場所静岡市 清水区葛沢、土 地内変更前契約金額295，900，000円変更後契約金額317，193，800円橋脚基礎の施工にあたり、\n電力会社と仮設受電設備について協議した結果、\n周辺地域への電力供給に支障を及ぼすおそれがあることが判明した。これに伴い、電力の安定供給を確保するため設変更概要備の仕様変更を行う必要が生じたことから、契約を変更する。\n（請負契約の変更により契約金額が3億円以上となるため、\n議会の議決に付すべき契約となる）\n静岡市葵区山崎一丁目35番地の1契約の相手方石福建設株式会社代表取締役 望月 克政\n\n## 審議\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**全会一致可決**しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "hard",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    }
+  ],
+  "faction_stances": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-41-stance-shizuoka-faction-jimin",
+      "bill_id": "shizuoka-r8-feb-2026-bill-41",
+      "faction_id": "shizuoka-faction-jimin",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-41-stance-shizuoka-faction-shiseikai",
+      "bill_id": "shizuoka-r8-feb-2026-bill-41",
+      "faction_id": "shizuoka-faction-shiseikai",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-41-stance-shizuoka-faction-komei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-41",
+      "faction_id": "shizuoka-faction-komei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-41-stance-shizuoka-faction-kyosan",
+      "bill_id": "shizuoka-r8-feb-2026-bill-41",
+      "faction_id": "shizuoka-faction-kyosan",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-41-stance-shizuoka-faction-rikken",
+      "bill_id": "shizuoka-r8-feb-2026-bill-41",
+      "faction_id": "shizuoka-faction-rikken",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-41-stance-shizuoka-faction-sosei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-41",
+      "faction_id": "shizuoka-faction-sosei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-41-stance-shizuoka-faction-changing",
+      "bill_id": "shizuoka-r8-feb-2026-bill-41",
+      "faction_id": "shizuoka-faction-changing",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-41-stance-shizuoka-faction-green",
+      "bill_id": "shizuoka-r8-feb-2026-bill-41",
+      "faction_id": "shizuoka-faction-green",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    }
+  ],
+  "created_at": "2026-06-16T12:00:09Z",
+  "updated_at": "2026-06-16T13:03:52Z"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "shizuoka-r8-feb-2026-bill-116",
+  "bill_number": "116",
+  "name": "静岡市清水社会福祉会館の指定管理者の指定について",
+  "slug": null,
+  "status": "approved",
+  "status_note": null,
+  "publish_status": "published",
+  "council_session_id": "shizuoka-r8-feb-2026",
+  "is_featured": false,
+  "published_at": "2026-02-09T00:00:00.000Z",
+  "submitted_date": "2026-02-09T00:00:00.000Z",
+  "thumbnail_url": null,
+  "share_thumbnail_url": null,
+  "pdf_url": "https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru12.pdf",
+  "tag_ids": [
+    "shizuoka-tag-welfare",
+    "shizuoka-tag-culture"
+  ],
+  "bill_contents": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-116-content-normal",
+      "bill_id": "shizuoka-r8-feb-2026-bill-116",
+      "title": "清水社会福祉会館のの運営委託先を決める件",
+      "summary": "清水社会福祉会館のの運営委託先を決める件に関する議案。静岡市清水社会福祉会館の施設などの運営を委ねる事業者を次のとおり指定する。",
+      "content": "## この議案は何？\n\n清水社会福祉会館のの運営委託先を決める件に関する議案です。\n\n## 内容\n\n公共施設などの管理・運営を行う**指定管理者**を定める、または指定期間等を変更する議案です。\n\n\n静岡市清水社会福祉会館の指定管理者を次のとおり指定する。\n\n管理を行わせる施設の 静岡市清水社会福祉会館名 称 及 び 所 在 地 静岡市清水区宮代町1番1号\n（所 在 地）静岡市葵区城内町1番1号指定管理者 （名称）社会福祉法人静岡市社会福祉協議会\n（代表者名）会長 三重野 隆志令和8年4月1日から指定期間令和13年3月31日まで\n\n## 審議の結果\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**全会一致可決**しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru12.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "normal",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-116-content-hard",
+      "bill_id": "shizuoka-r8-feb-2026-bill-116",
+      "title": "静岡市清水社会福祉会館の指定管理者の指定について",
+      "summary": "静岡市清水社会福祉会館の指定管理者の指定について。静岡市清水社会福祉会館の指定管理者を次のとおり指定する。",
+      "content": "## 概要\n\n本議案は、公共施設等の指定管理者を指定または変更するものです。\n\n## 議案の内容\n\n静岡市清水社会福祉会館の指定管理者を次のとおり指定する。\n\n管理を行わせる施設の 静岡市清水社会福祉会館名 称 及 び 所 在 地 静岡市清水区宮代町1番1号\n（所 在 地）静岡市葵区城内町1番1号指定管理者 （名称）社会福祉法人静岡市社会福祉協議会\n（代表者名）会長 三重野 隆志令和8年4月1日から指定期間令和13年3月31日まで\n\n## 審議\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**全会一致可決**しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru12.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "hard",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    }
+  ],
+  "faction_stances": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-116-stance-shizuoka-faction-jimin",
+      "bill_id": "shizuoka-r8-feb-2026-bill-116",
+      "faction_id": "shizuoka-faction-jimin",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-116-stance-shizuoka-faction-shiseikai",
+      "bill_id": "shizuoka-r8-feb-2026-bill-116",
+      "faction_id": "shizuoka-faction-shiseikai",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-116-stance-shizuoka-faction-komei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-116",
+      "faction_id": "shizuoka-faction-komei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-116-stance-shizuoka-faction-kyosan",
+      "bill_id": "shizuoka-r8-feb-2026-bill-116",
+      "faction_id": "shizuoka-faction-kyosan",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-116-stance-shizuoka-faction-rikken",
+      "bill_id": "shizuoka-r8-feb-2026-bill-116",
+      "faction_id": "shizuoka-faction-rikken",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-116-stance-shizuoka-faction-sosei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-116",
+      "faction_id": "shizuoka-faction-sosei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-116-stance-shizuoka-faction-changing",
+      "bill_id": "shizuoka-r8-feb-2026-bill-116",
+      "faction_id": "shizuoka-faction-changing",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-116-stance-shizuoka-faction-green",
+      "bill_id": "shizuoka-r8-feb-2026-bill-116",
+      "faction_id": "shizuoka-faction-green",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    }
+  ],
+  "created_at": "2026-06-16T12:00:09Z",
+  "updated_at": "2026-06-16T13:03:52Z"
+}

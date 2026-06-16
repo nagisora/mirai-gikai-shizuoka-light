@@ -106,8 +106,8 @@
   --color-mirai-progress-fill: #a9e89d;
 
   /* Gradient endpoints */
-  --color-mirai-gradient-start: #00873c;
-  --color-mirai-gradient-end: #4caf50;
+  --color-mirai-gradient-start: #5eb3e8;
+  --color-mirai-gradient-end: #b8dff5;
 }
 
 :root {
@@ -118,8 +118,8 @@
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: #007a3d;
-  --primary-accent: #005f2f;
+  --primary: #1a75bc;
+  --primary-accent: #125a91;
   --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);

@@ -1,0 +1,118 @@
+{
+  "id": "shizuoka-r8-feb-2026-bill-86",
+  "bill_number": "86",
+  "name": "静岡市子ども・子育て支援法施行条例の一部改正について",
+  "slug": null,
+  "status": "approved",
+  "status_note": null,
+  "publish_status": "published",
+  "council_session_id": "shizuoka-r8-feb-2026",
+  "is_featured": true,
+  "published_at": "2026-02-09T00:00:00.000Z",
+  "submitted_date": "2026-02-09T00:00:00.000Z",
+  "thumbnail_url": null,
+  "share_thumbnail_url": null,
+  "pdf_url": "https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru5r.pdf",
+  "tag_ids": [
+    "shizuoka-tag-child",
+    "shizuoka-tag-governance"
+  ],
+  "bill_contents": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-86-content-normal",
+      "bill_id": "shizuoka-r8-feb-2026-bill-86",
+      "title": "子育て支援のルールを国の改定に合わせて直す件",
+      "summary": "国の子ども・子育て支援法の改正に合わせ、静岡市の関連条例を直す議案です。保育所の一時預かり（通園支援）や支給認定の手続きなど、市の子育て支援制度を令和8年4月から新しいルールで運用します。",
+      "content": "## この議案は何？\n\n国の**子ども・子育て支援法**が改正されたのに合わせて、静岡市の「子ども・子育て支援法施行条例」を直す議案です。\n\n## 市民に関係すること\n\n主に次のような見直しです。\n\n- **一時預かり（乳児等通園支援）**に関する国の新しい規定を、市の条例にも反映\n- 支給の手続きで使う**認定証の名称**（「乳児等支援支給認定証」など）を追加\n- 国の条文番号の変わりに合わせた**引用の整理**\n\n## いつから？\n\n- 一部：**公布の日**から\n- 主な改正：**2026年（令和8年）4月1日**から\n\n## 審議の結果\n\n令和8年2月定例会（2026年2月9日〜3月19日）で**全会一致可決**しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru5r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "normal",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:48:28Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-86-content-hard",
+      "bill_id": "shizuoka-r8-feb-2026-bill-86",
+      "title": "静岡市子ども・子育て支援法施行条例の一部改正について",
+      "summary": "子ども・子育て支援法の一部改正に伴い、静岡市子ども・子育て支援法施行条例（平成27年静岡市条例第9号）を改正する議案。通園支援事業の対象条文追加、支給認定証の表記追加等。第2条は令和8年4月1日施行。",
+      "content": "## 概要\n\n本議案は、子ども・子育て支援法の改正に伴う**施行条例**の整合を図るもので、静岡市子ども・子育て支援法施行条例（平成27年静岡市条例第9号）の一部を改正します。地方自治法第96条第1項第1号に基づき、市議会の**議決**を求めます。\n\n## 主な改正内容\n\n### 第1条（公布日施行）\n\n- 第2条第1号：「法第10条の5若しくは」の追加、「同項」を「これら」に改める\n\n### 第2条（令和8年4月1日施行）\n\n- 第13条第1項の引用を第13条に整理\n- 「法第30条の13」等、国法改正に伴う**条文引用の追加・修正**\n- 第3号：「法第24条第2項又は法第30条の18第2項」への拡充\n- 「支給認定証」に加え**「乳児等支援支給認定証」**を明記\n\n## 背景\n\n国の子ども・子育て支援制度（通園支援・支給認定等）の改正を受け、市条例上の用語・引用条文を国法と一致させる必要があるための**技術的整合**を含む改正です。\n\n## 審議\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**全会一致可決**。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru5r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "hard",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:48:28Z"
+    }
+  ],
+  "faction_stances": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-86-stance-shizuoka-faction-jimin",
+      "bill_id": "shizuoka-r8-feb-2026-bill-86",
+      "faction_id": "shizuoka-faction-jimin",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-86-stance-shizuoka-faction-shiseikai",
+      "bill_id": "shizuoka-r8-feb-2026-bill-86",
+      "faction_id": "shizuoka-faction-shiseikai",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-86-stance-shizuoka-faction-komei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-86",
+      "faction_id": "shizuoka-faction-komei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-86-stance-shizuoka-faction-kyosan",
+      "bill_id": "shizuoka-r8-feb-2026-bill-86",
+      "faction_id": "shizuoka-faction-kyosan",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-86-stance-shizuoka-faction-rikken",
+      "bill_id": "shizuoka-r8-feb-2026-bill-86",
+      "faction_id": "shizuoka-faction-rikken",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-86-stance-shizuoka-faction-sosei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-86",
+      "faction_id": "shizuoka-faction-sosei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-86-stance-shizuoka-faction-changing",
+      "bill_id": "shizuoka-r8-feb-2026-bill-86",
+      "faction_id": "shizuoka-faction-changing",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-86-stance-shizuoka-faction-green",
+      "bill_id": "shizuoka-r8-feb-2026-bill-86",
+      "faction_id": "shizuoka-faction-green",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    }
+  ],
+  "created_at": "2026-06-16T12:00:09Z",
+  "updated_at": "2026-06-16T12:48:28Z"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "shizuoka-r8-feb-2026-bill-37",
+  "bill_number": "37",
+  "name": "和解について",
+  "slug": null,
+  "status": "approved",
+  "status_note": null,
+  "publish_status": "published",
+  "council_session_id": "shizuoka-r8-feb-2026",
+  "is_featured": false,
+  "published_at": "2026-02-09T00:00:00.000Z",
+  "submitted_date": "2026-02-09T00:00:00.000Z",
+  "thumbnail_url": null,
+  "share_thumbnail_url": null,
+  "pdf_url": "https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf",
+  "tag_ids": [
+    "shizuoka-tag-governance"
+  ],
+  "bill_contents": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-37-content-normal",
+      "bill_id": "shizuoka-r8-feb-2026-bill-37",
+      "title": "和解",
+      "summary": "和解に関する議案。静岡市歴史博物館の建設工事設計業務に関連し、建築工事の追加工事及び展示工事の工期延長が発生し、これらに追加の費用を要した件について、次のとおり和解をする。",
+      "content": "## この議案は何？\n\n和解に関する議案です。\n\n## 主な内容\n\n\n## 審議の結果\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**全会一致可決**しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "normal",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-37-content-hard",
+      "bill_id": "shizuoka-r8-feb-2026-bill-37",
+      "title": "和解について",
+      "summary": "和解について。静岡市歴史博物館の建設工事設計業務に関連し、建築工事の追加工事及び展示工事の工期延長が発生し、これらに追加の費用を要した件について、次のとおり和解をする。",
+      "content": "## 概要\n\n本議案は、訴訟等に関する和解について、市議会の同意を求めるものです。\n\n## 議案の内容\n\n静岡市歴史博物館の建設工事設計業務に関連し、建築工事の追加工事及び展示工事の工期延長が発生し、これらに追加の費用を要した件について、次のとおり和解をする。\n\n1 相手方所在地東京都小平市花小金井南町二丁目6番7号名 称有限会社ＳＡＮＡＡ事務所代表取締役 妹島 和世\n2 解決金額9，500，000円\n3 和解の要旨\n（1） 相手方は、静岡市に対して本件の解決金として金 9,500,000 円を支払う。\n（2） 静岡市及び相手方は、前号に定める事項のほか、本件に関し、互いに何らの債権債務のないことを相互に確認する。\n\n## 審議\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**全会一致可決**しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "hard",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    }
+  ],
+  "faction_stances": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-37-stance-shizuoka-faction-jimin",
+      "bill_id": "shizuoka-r8-feb-2026-bill-37",
+      "faction_id": "shizuoka-faction-jimin",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-37-stance-shizuoka-faction-shiseikai",
+      "bill_id": "shizuoka-r8-feb-2026-bill-37",
+      "faction_id": "shizuoka-faction-shiseikai",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-37-stance-shizuoka-faction-komei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-37",
+      "faction_id": "shizuoka-faction-komei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-37-stance-shizuoka-faction-kyosan",
+      "bill_id": "shizuoka-r8-feb-2026-bill-37",
+      "faction_id": "shizuoka-faction-kyosan",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-37-stance-shizuoka-faction-rikken",
+      "bill_id": "shizuoka-r8-feb-2026-bill-37",
+      "faction_id": "shizuoka-faction-rikken",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-37-stance-shizuoka-faction-sosei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-37",
+      "faction_id": "shizuoka-faction-sosei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-37-stance-shizuoka-faction-changing",
+      "bill_id": "shizuoka-r8-feb-2026-bill-37",
+      "faction_id": "shizuoka-faction-changing",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-37-stance-shizuoka-faction-green",
+      "bill_id": "shizuoka-r8-feb-2026-bill-37",
+      "faction_id": "shizuoka-faction-green",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    }
+  ],
+  "created_at": "2026-06-16T12:00:09Z",
+  "updated_at": "2026-06-16T13:03:52Z"
+}

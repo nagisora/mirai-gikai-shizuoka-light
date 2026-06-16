@@ -2,6 +2,7 @@ import { Download, Plus } from "lucide-react";
 import Link from "next/link";
 
 import { Button } from "@/components/ui/button";
+import { siteConfig } from "@/config/site.config";
 import { routes } from "@/lib/routes";
 import { ResizableBillTable } from "../../../client/components/bill-list/resizable-bill-table";
 import type { BillSortConfig } from "../../../shared/types";
@@ -43,12 +44,14 @@ export async function BillList({
       <div className="mb-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
         <div className="text-sm text-gray-600">{bills.length}件の議案</div>
         <div className="flex items-center gap-2">
-          <Link href={routes.billImport()}>
-            <Button variant="outline">
-              <Download className="h-4 w-4 mr-1" />
-              公式取り込み
-            </Button>
-          </Link>
+          {siteConfig.features.showOfficialImport && (
+            <Link href={routes.billImport()}>
+              <Button variant="outline">
+                <Download className="h-4 w-4 mr-1" />
+                公式取り込み
+              </Button>
+            </Link>
+          )}
           <Link href={routes.billNew()}>
             <Button>
               <Plus className="h-4 w-4 mr-1" />

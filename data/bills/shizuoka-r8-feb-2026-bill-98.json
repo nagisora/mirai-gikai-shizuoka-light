@@ -1,0 +1,117 @@
+{
+  "id": "shizuoka-r8-feb-2026-bill-98",
+  "bill_number": "98",
+  "name": "静岡ヘリポート条例の一部改正について",
+  "slug": null,
+  "status": "approved",
+  "status_note": null,
+  "publish_status": "published",
+  "council_session_id": "shizuoka-r8-feb-2026",
+  "is_featured": false,
+  "published_at": "2026-02-09T00:00:00.000Z",
+  "submitted_date": "2026-02-09T00:00:00.000Z",
+  "thumbnail_url": null,
+  "share_thumbnail_url": null,
+  "pdf_url": "https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru12.pdf",
+  "tag_ids": [
+    "shizuoka-tag-governance"
+  ],
+  "bill_contents": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-98-content-normal",
+      "bill_id": "shizuoka-r8-feb-2026-bill-98",
+      "title": "静岡ヘリポートのルールを変える件",
+      "summary": "静岡ヘリポートのルールを変える件に関する議案。静岡ヘリポート条例の一部を改正する条例を次のように定める。",
+      "content": "## この議案は何？\n\n静岡ヘリポートのルールを変える件に関する議案です。\n\n## 内容\n\n静岡ヘリポート条例の一部を改正する条例を次のように定める。\n\n静岡ヘリポート条例の一部を改正する条例静岡ヘリポート条例（平成15年静岡市条例第239号）の一部を次のように改正する。\n第26条を第27条とし、第17条から第25条までを1条ずつ繰り下げる。\n第16条中「利用の許可」を「第5条第1項、第12条第1項若しくは第13条第1項の規定による許可」に、\n「利用の条件」を「その条件」に改め、同条第2号中「第5条第2項」の次に「、\n第12条第2項又は第13条第2項」を加え、同条を第17条とする。\n第15条を第16条とし、第12条から第14条までを1条ずつ繰り下げ、第11条の次に次の1条を加える。\n（構内営業）\n第12条 ヘリポートで営業しようとする者は、規則で定める場合を除き、施設などの運営を委ねる事業者の許可を受けなければならない。許可を受けた事項を変更しようとするときも、同様とする。\n2 \n\n## いつから？\n\n- 令和8年4月1日から施行\n\n## 審議の結果\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**全会一致可決**しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru12.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "normal",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-98-content-hard",
+      "bill_id": "shizuoka-r8-feb-2026-bill-98",
+      "title": "静岡ヘリポート条例の一部改正について",
+      "summary": "静岡ヘリポート条例の一部改正について。静岡ヘリポート条例の一部を改正する条例を次のように定める。",
+      "content": "## 概要\n\n本議案は、静岡市条例の制定・改正または廃止に関するもので、市議会の議決を求めるものです。\n\n## 議案の内容\n\n静岡ヘリポート条例の一部を改正する条例を次のように定める。\n\n静岡ヘリポート条例の一部を改正する条例静岡ヘリポート条例（平成15年静岡市条例第239号）の一部を次のように改正する。\n第26条を第27条とし、第17条から第25条までを1条ずつ繰り下げる。\n第16条中「利用の許可」を「第5条第1項、第12条第1項若しくは第13条第1項の規定による許可」に、\n「利用の条件」を「その条件」に改め、同条第2号中「第5条第2項」の次に「、\n第12条第2項又は第13条第2項」を加え、同条を第17条とする。\n第15条を第16条とし、第12条から第14条までを1条ずつ繰り下げ、第11条の次に次の1条を加える。\n（構内営業）\n第12条 ヘリポートで営業しようとする者は、規則で定める場合を除き、指定管理者の許可を受けなければならない。許可を受けた事項を変更しようとするときも、同様とする。\n2 指定管理者は、前項の許可の際、管理上必要な条件を付けることができる。\n附 則この条例は、令和8年4月1日から施行する。\n\n## 審議\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**全会一致可決**しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru12.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "hard",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    }
+  ],
+  "faction_stances": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-98-stance-shizuoka-faction-jimin",
+      "bill_id": "shizuoka-r8-feb-2026-bill-98",
+      "faction_id": "shizuoka-faction-jimin",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-98-stance-shizuoka-faction-shiseikai",
+      "bill_id": "shizuoka-r8-feb-2026-bill-98",
+      "faction_id": "shizuoka-faction-shiseikai",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-98-stance-shizuoka-faction-komei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-98",
+      "faction_id": "shizuoka-faction-komei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-98-stance-shizuoka-faction-kyosan",
+      "bill_id": "shizuoka-r8-feb-2026-bill-98",
+      "faction_id": "shizuoka-faction-kyosan",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-98-stance-shizuoka-faction-rikken",
+      "bill_id": "shizuoka-r8-feb-2026-bill-98",
+      "faction_id": "shizuoka-faction-rikken",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-98-stance-shizuoka-faction-sosei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-98",
+      "faction_id": "shizuoka-faction-sosei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-98-stance-shizuoka-faction-changing",
+      "bill_id": "shizuoka-r8-feb-2026-bill-98",
+      "faction_id": "shizuoka-faction-changing",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-98-stance-shizuoka-faction-green",
+      "bill_id": "shizuoka-r8-feb-2026-bill-98",
+      "faction_id": "shizuoka-faction-green",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    }
+  ],
+  "created_at": "2026-06-16T12:00:09Z",
+  "updated_at": "2026-06-16T13:03:52Z"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "shizuoka-r8-feb-2026-bill-83",
+  "bill_number": "83",
+  "name": "静岡市博物館条例の一部改正について",
+  "slug": null,
+  "status": "approved",
+  "status_note": null,
+  "publish_status": "published",
+  "council_session_id": "shizuoka-r8-feb-2026",
+  "is_featured": false,
+  "published_at": "2026-02-09T00:00:00.000Z",
+  "submitted_date": "2026-02-09T00:00:00.000Z",
+  "thumbnail_url": null,
+  "share_thumbnail_url": null,
+  "pdf_url": "https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru5r.pdf",
+  "tag_ids": [
+    "shizuoka-tag-culture",
+    "shizuoka-tag-governance"
+  ],
+  "bill_contents": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-83-content-normal",
+      "bill_id": "shizuoka-r8-feb-2026-bill-83",
+      "title": "博物館のルールを変える件",
+      "summary": "博物館のルールを変える件に関する議案。静岡市博物館条例の一部を改正する条例を次のように定める。",
+      "content": "## この議案は何？\n\n博物館のルールを変える件に関する議案です。\n\n## 内容\n\n静岡市博物館条例の一部を改正する条例を次のように定める。\n\n静岡市博物館条例の一部を改正する条例静岡市博物館条例（平成15年静岡市条例第275号）の一部を次のように改正する。\n題名を次のように改める。\n静岡市立登呂博物館及び静岡市立芹沢銈介美術館条例\n\n## 審議の結果\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**全会一致可決**しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru5r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "normal",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-83-content-hard",
+      "bill_id": "shizuoka-r8-feb-2026-bill-83",
+      "title": "静岡市博物館条例の一部改正について",
+      "summary": "静岡市博物館条例の一部改正について。静岡市博物館条例の一部を改正する条例を次のように定める。",
+      "content": "## 概要\n\n本議案は、静岡市条例の制定・改正または廃止に関するもので、市議会の議決を求めるものです。\n\n## 議案の内容\n\n静岡市博物館条例の一部を改正する条例を次のように定める。\n\n静岡市博物館条例の一部を改正する条例静岡市博物館条例（平成15年静岡市条例第275号）の一部を次のように改正する。\n題名を次のように改める。\n静岡市立登呂博物館及び静岡市立芹沢銈介美術館条例\n第1条を次のように改める。\n第1条静岡市は、静岡市立登呂博物館及び静岡市立芹沢銈介美術館（以下これらを「登呂博物館等」という。）を次のとおり設置する。\n名称静岡市立登呂博物館位置静岡市駿河区登呂五丁目10番5号静岡市立芹沢銈介美術館\n第2条を削る。\n第3条第3項中「静岡市立登呂博物館及び静岡市立芹沢銈介美術館（以下これらを「登呂博物館等」という。）」を「登呂博物館等」に改め、同条を第2条とする。\n第4条を第3条とし、第5条から第10条までを1条ずつ繰り上げる。\n第11条第1項中「法」を「博物館法（昭和26年法律第285号）」に改め、同条を第10条とする。\n第12条を第11条とし、第13条から第15条までを1条ずつ繰り上げる。\n附則この条例は、公布の日から施行する。\n\n## 審議\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**全会一致可決**しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru5r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "hard",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T13:03:52Z"
+    }
+  ],
+  "faction_stances": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-83-stance-shizuoka-faction-jimin",
+      "bill_id": "shizuoka-r8-feb-2026-bill-83",
+      "faction_id": "shizuoka-faction-jimin",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-83-stance-shizuoka-faction-shiseikai",
+      "bill_id": "shizuoka-r8-feb-2026-bill-83",
+      "faction_id": "shizuoka-faction-shiseikai",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-83-stance-shizuoka-faction-komei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-83",
+      "faction_id": "shizuoka-faction-komei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-83-stance-shizuoka-faction-kyosan",
+      "bill_id": "shizuoka-r8-feb-2026-bill-83",
+      "faction_id": "shizuoka-faction-kyosan",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-83-stance-shizuoka-faction-rikken",
+      "bill_id": "shizuoka-r8-feb-2026-bill-83",
+      "faction_id": "shizuoka-faction-rikken",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-83-stance-shizuoka-faction-sosei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-83",
+      "faction_id": "shizuoka-faction-sosei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-83-stance-shizuoka-faction-changing",
+      "bill_id": "shizuoka-r8-feb-2026-bill-83",
+      "faction_id": "shizuoka-faction-changing",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-83-stance-shizuoka-faction-green",
+      "bill_id": "shizuoka-r8-feb-2026-bill-83",
+      "faction_id": "shizuoka-faction-green",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    }
+  ],
+  "created_at": "2026-06-16T12:00:09Z",
+  "updated_at": "2026-06-16T13:03:52Z"
+}

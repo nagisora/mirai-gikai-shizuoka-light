@@ -1,0 +1,117 @@
+{
+  "id": "shizuoka-r8-feb-2026-bill-142",
+  "bill_number": "142",
+  "name": "駿府城公園「東御門・巽櫓、坤櫓、日本庭園及び茶室」の指定管理者の指定",
+  "slug": null,
+  "status": "approved",
+  "status_note": null,
+  "publish_status": "published",
+  "council_session_id": "shizuoka-r8-feb-2026",
+  "is_featured": true,
+  "published_at": "2026-02-09T00:00:00.000Z",
+  "submitted_date": "2026-02-09T00:00:00.000Z",
+  "thumbnail_url": null,
+  "share_thumbnail_url": null,
+  "pdf_url": "https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru13.pdf",
+  "tag_ids": [
+    "shizuoka-tag-culture"
+  ],
+  "bill_contents": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-142-content-normal",
+      "bill_id": "shizuoka-r8-feb-2026-bill-142",
+      "title": "駿府城公園の運営委託期間を1年延長する件",
+      "summary": "駿府城公園内の東御門・櫓・日本庭園など4施設の運営を任せている事業者の委託期間を、2026年3月末から2027年3月末まで1年延長する議案です。天守台ガイダンス施設の開館に合わせ、今後の一体運営を検討するための措置です。",
+      "content": "## この議案は何？\n\n駿府城公園の**東御門・巽櫓・坤櫓・日本庭園・茶室**の運営を民間等に任せている「指定管理者」の**委託期間を1年延長**する議案です。\n\n## なぜ延長？\n\n| | 期間 |\n|---|---|\n| **変更前** | 2021年4月1日〜2026年3月31日 |\n| **変更後** | 2021年4月1日〜**2027年3月31日** |\n\n公園内に**駿府城跡天守台野外展示ガイダンス施設**（2027年度＝令和9年度開館予定）ができる予定です。ガイダンス施設を含めた**4施設の一体管理**をどうするか検討する間、現行の運営体制を維持するため、期間を1年延ばします。\n\n## 審議の結果\n\n令和8年2月定例会（2026年2月9日〜3月19日）で**全会一致可決**しました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru13.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "normal",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:48:28Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-142-content-hard",
+      "bill_id": "shizuoka-r8-feb-2026-bill-142",
+      "title": "駿府城公園「東御門・巽櫓、坤櫓、日本庭園及び茶室」の指定管理者の指定の変更",
+      "summary": "駿府城公園4施設の指定管理者（令和3年3月11日議決）について、指定期間を令和8年3月31日から令和9年3月31日まで1年延長する変更議案。天守台ガイダンス施設開館に伴う一体管理検討が理由。",
+      "content": "## 概要\n\n本議案は、地方自治法第244条の2第6項に基づき、公共施設の**指定管理者**の指定期間を変更するもので、市議会の議決を求めます。\n\n## 対象施設\n\n駿府城公園内の次の施設群：\n\n- 東御門\n- 巽櫓・坤櫓\n- 日本庭園及び茶室\n\n## 変更内容\n\n| 区分 | 指定期間 |\n|------|----------|\n| 変更前 | 令和3年4月1日〜令和8年3月31日 |\n| 変更後 | 令和3年4月1日〜**令和9年3月31日** |\n\n## 変更理由\n\n1. 当該施設は駿府城公園内に設置されている\n2. 同公園内に**（仮称）駿府城跡天守台野外展示ガイダンス施設**が令和9年度に開館予定\n3. ガイダンス施設を含めた**4施設の一体管理**について検討するため、現行指定管理者の指定期間を**1年延長**\n\nなお、指定管理者の選任自体（令和3年3月11日議決）の変更ではなく、**指定期間の変更**です。\n\n## 審議\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、**全会一致可決**。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru13.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+      "difficulty_level": "hard",
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:48:28Z"
+    }
+  ],
+  "faction_stances": [
+    {
+      "id": "shizuoka-r8-feb-2026-bill-142-stance-shizuoka-faction-jimin",
+      "bill_id": "shizuoka-r8-feb-2026-bill-142",
+      "faction_id": "shizuoka-faction-jimin",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-142-stance-shizuoka-faction-shiseikai",
+      "bill_id": "shizuoka-r8-feb-2026-bill-142",
+      "faction_id": "shizuoka-faction-shiseikai",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-142-stance-shizuoka-faction-komei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-142",
+      "faction_id": "shizuoka-faction-komei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-142-stance-shizuoka-faction-kyosan",
+      "bill_id": "shizuoka-r8-feb-2026-bill-142",
+      "faction_id": "shizuoka-faction-kyosan",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-142-stance-shizuoka-faction-rikken",
+      "bill_id": "shizuoka-r8-feb-2026-bill-142",
+      "faction_id": "shizuoka-faction-rikken",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-142-stance-shizuoka-faction-sosei",
+      "bill_id": "shizuoka-r8-feb-2026-bill-142",
+      "faction_id": "shizuoka-faction-sosei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-142-stance-shizuoka-faction-changing",
+      "bill_id": "shizuoka-r8-feb-2026-bill-142",
+      "faction_id": "shizuoka-faction-changing",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    },
+    {
+      "id": "shizuoka-r8-feb-2026-bill-142-stance-shizuoka-faction-green",
+      "bill_id": "shizuoka-r8-feb-2026-bill-142",
+      "faction_id": "shizuoka-faction-green",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T12:00:09Z",
+      "updated_at": "2026-06-16T12:00:09Z"
+    }
+  ],
+  "created_at": "2026-06-16T12:00:09Z",
+  "updated_at": "2026-06-16T12:48:28Z"
+}

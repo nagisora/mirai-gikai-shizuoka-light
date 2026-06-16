@@ -1,0 +1,15 @@
+{
+  "id": "shizuoka-faction-green",
+  "name": "緑の党グリーンズジャパン",
+  "display_name": "緑の党",
+  "alternative_names": [
+    "緑の党",
+    "緑の党グリーンズジャパン",
+    "緑"
+  ],
+  "sort_order": 8,
+  "logo_url": null,
+  "is_active": true,
+  "created_at": "2026-06-16T12:00:09Z",
+  "updated_at": "2026-06-16T12:00:09Z"
+}

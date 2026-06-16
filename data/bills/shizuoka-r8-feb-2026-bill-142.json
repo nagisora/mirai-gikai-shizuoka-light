@@ -5,9 +5,9 @@
   "slug": null,
   "status": "approved",
   "status_note": null,
-  "publish_status": "draft",
+  "publish_status": "published",
   "council_session_id": "shizuoka-r8-feb-2026",
-  "is_featured": false,
+  "is_featured": true,
   "published_at": "2026-02-09T00:00:00.000Z",
   "submitted_date": "2026-02-09T00:00:00.000Z",
   "thumbnail_url": null,
@@ -113,5 +113,5 @@
     }
   ],
   "created_at": "2026-06-16T12:00:09Z",
-  "updated_at": "2026-06-16T12:17:25Z"
+  "updated_at": "2026-06-16T12:42:27Z"
 }

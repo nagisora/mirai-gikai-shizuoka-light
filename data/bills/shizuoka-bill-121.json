@@ -1,0 +1,117 @@
+{
+  "id": "shizuoka-bill-121",
+  "bill_number": "121",
+  "name": "静岡市工芸と歴史の体験施設「駿府匠宿」の指定管理者の指定について",
+  "slug": null,
+  "status": "approved",
+  "status_note": null,
+  "publish_status": "draft",
+  "council_session_id": "shizuoka-r8-feb-2026",
+  "is_featured": false,
+  "published_at": "2026-02-09T00:00:00.000Z",
+  "submitted_date": "2026-02-09T00:00:00.000Z",
+  "thumbnail_url": null,
+  "share_thumbnail_url": null,
+  "pdf_url": "https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf",
+  "tag_ids": [
+    "shizuoka-tag-culture"
+  ],
+  "bill_contents": [
+    {
+      "id": "shizuoka-bill-121-content-normal",
+      "bill_id": "shizuoka-bill-121",
+      "title": "静岡市工芸と歴史の体験施設「駿府匠宿」の指定管理者の指定について",
+      "summary": "",
+      "content": "",
+      "difficulty_level": "normal",
+      "created_at": "2026-06-16T11:58:59Z",
+      "updated_at": "2026-06-16T11:58:59Z"
+    },
+    {
+      "id": "shizuoka-bill-121-content-hard",
+      "bill_id": "shizuoka-bill-121",
+      "title": "静岡市工芸と歴史の体験施設「駿府匠宿」の指定管理者の指定について",
+      "summary": "",
+      "content": "",
+      "difficulty_level": "hard",
+      "created_at": "2026-06-16T11:58:59Z",
+      "updated_at": "2026-06-16T11:58:59Z"
+    }
+  ],
+  "faction_stances": [
+    {
+      "id": "shizuoka-bill-121-stance-shizuoka-faction-jimin",
+      "bill_id": "shizuoka-bill-121",
+      "faction_id": "shizuoka-faction-jimin",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T11:58:59Z",
+      "updated_at": "2026-06-16T11:58:59Z"
+    },
+    {
+      "id": "shizuoka-bill-121-stance-shizuoka-faction-shiseikai",
+      "bill_id": "shizuoka-bill-121",
+      "faction_id": "shizuoka-faction-shiseikai",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T11:58:59Z",
+      "updated_at": "2026-06-16T11:58:59Z"
+    },
+    {
+      "id": "shizuoka-bill-121-stance-shizuoka-faction-komei",
+      "bill_id": "shizuoka-bill-121",
+      "faction_id": "shizuoka-faction-komei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T11:58:59Z",
+      "updated_at": "2026-06-16T11:58:59Z"
+    },
+    {
+      "id": "shizuoka-bill-121-stance-shizuoka-faction-kyosan",
+      "bill_id": "shizuoka-bill-121",
+      "faction_id": "shizuoka-faction-kyosan",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T11:58:59Z",
+      "updated_at": "2026-06-16T11:58:59Z"
+    },
+    {
+      "id": "shizuoka-bill-121-stance-shizuoka-faction-rikken",
+      "bill_id": "shizuoka-bill-121",
+      "faction_id": "shizuoka-faction-rikken",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T11:58:59Z",
+      "updated_at": "2026-06-16T11:58:59Z"
+    },
+    {
+      "id": "shizuoka-bill-121-stance-shizuoka-faction-sosei",
+      "bill_id": "shizuoka-bill-121",
+      "faction_id": "shizuoka-faction-sosei",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T11:58:59Z",
+      "updated_at": "2026-06-16T11:58:59Z"
+    },
+    {
+      "id": "shizuoka-bill-121-stance-shizuoka-faction-changing",
+      "bill_id": "shizuoka-bill-121",
+      "faction_id": "shizuoka-faction-changing",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T11:58:59Z",
+      "updated_at": "2026-06-16T11:58:59Z"
+    },
+    {
+      "id": "shizuoka-bill-121-stance-shizuoka-faction-green",
+      "bill_id": "shizuoka-bill-121",
+      "faction_id": "shizuoka-faction-green",
+      "type": "for",
+      "comment": null,
+      "created_at": "2026-06-16T11:58:59Z",
+      "updated_at": "2026-06-16T11:58:59Z"
+    }
+  ],
+  "created_at": "2026-06-16T11:58:59Z",
+  "updated_at": "2026-06-16T11:58:59Z"
+}

@@ -5,11 +5,18 @@ from __future__ import annotations
 import json
 import re
 import subprocess
+import sys
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from lib.bill_pdf_content import (  # noqa: E402
+    BillPdfConfig,
+    build_bill_contents,
+    load_pdf_sections,
+)
 DATA = ROOT / "data"
 TMP = Path("/tmp/shizuoka-pdf")
 SESSION_ID = "shizuoka-r8-feb-2026"
@@ -400,19 +407,6 @@ def guess_tags(title: str) -> list[str]:
     return tags or ["shizuoka-tag-governance"]
 
 
-def make_bill_content(bill_id: str, title: str, level: str) -> dict:
-    return {
-        "id": f"{bill_id}-content-{level}",
-        "bill_id": bill_id,
-        "title": title,
-        "summary": "",
-        "content": "",
-        "difficulty_level": level,
-        "created_at": NOW,
-        "updated_at": NOW,
-    }
-
-
 def make_stances(bill_id: str, votes: list[str]) -> list[dict]:
     stances: list[dict] = []
     for faction_id, vote in zip(FACTION_IDS, votes, strict=False):
@@ -464,6 +458,15 @@ def main() -> None:
             row["title"] = title_overrides.get(row["key"], row["title"])
         cleaned_rows.append(row)
     rows = cleaned_rows
+
+    pdf_config = BillPdfConfig(
+        pdf_base=PDF_BASE,
+        session_url="https://www.city.shizuoka.lg.jp/gikai/s900188.html",
+        session_line="令和8年2月定例会（2026年2月9日〜3月19日）",
+        bill_pdfs=tuple(BILL_PDFS),
+        tmp_dir=TMP,
+    )
+    pdf_sections = load_pdf_sections(pdf_config)
 
     # 発議は結果 PDF にのみ存在する場合のフォールバック
     for extra_key, extra_title in {
@@ -564,10 +567,14 @@ def main() -> None:
             "share_thumbnail_url": None,
             "pdf_url": f"{PDF_BASE}2gatsumaru2r.pdf",
             "tag_ids": guess_tags(title),
-            "bill_contents": [
-                make_bill_content(bill_id, display_name, "normal"),
-                make_bill_content(bill_id, display_name, "hard"),
-            ],
+            "bill_contents": build_bill_contents(
+                bill_id=bill_id,
+                bill_number=bill_number,
+                display_name=display_name,
+                sections=pdf_sections,
+                config=pdf_config,
+                now=NOW,
+            ),
             "faction_stances": make_stances(bill_id, votes),
             "created_at": NOW,
             "updated_at": NOW,

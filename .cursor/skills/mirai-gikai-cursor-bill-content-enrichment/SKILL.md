@@ -1,20 +1,27 @@
 ---
 name: mirai-gikai-cursor-bill-content-enrichment
-description: Researches official PDFs and web sources to fill bill_contents (normal/hard summary and Markdown body) in mirai-gikai-lightfork JSON data without Admin AI CLI. Use when enriching bill content, replacing the Admin「AIコンテンツ補完」button, filling empty bill_contents after data collection, or when the user asks to generate ふつう/難しい versions of bill text.
+description: Fills or updates bill_contents (normal/hard summary and Markdown) in existing mirai-gikai-lightfork bill JSON from official PDFs. Use when re-enriching content only, fixing bill bodies, or updating empty bill_contents on already-registered bills. For new session registration with metadata and content together, use mirai-gikai-cursor-session-seeding instead.
 ---
 
-# mirai-gikai Cursor 議案コンテンツ補完
+# mirai-gikai Cursor 議案コンテンツ補完（部分更新）
 
-Admin の **AIコンテンツ補完**（`admin/src/features/bills-edit/actions/enrich-bill-contents.ts`）と同等の調査・生成を、Cursor エージェントが Gemini CLI なしで行う。
+Admin の **AIコンテンツ補完**相当。既存議案の `bill_contents` だけを更新する。
 
-## データ収集スキルとの違い
+> **新規定例会の初回登録**は [mirai-gikai-cursor-session-seeding](../mirai-gikai-cursor-session-seeding/SKILL.md) を使う（メタデータ + コンテンツを一括）。
 
-| スキル | 対象 | Admin 相当 |
-|--------|------|------------|
-| [mirai-gikai-cursor-data-collection](../mirai-gikai-cursor-data-collection/SKILL.md) | 議案一覧・賛否・メタデータ | AI 情報収集 |
-| **本スキル** | 各議案の `bill_contents`（要約・本文） | AIコンテンツ補完 |
+## スキル使い分け
 
-データ収集後、`bill_contents` の `summary` / `content` が空のままなのが正常。本スキルで埋める。
+| スキル | 対象 |
+|--------|------|
+| [session-seeding](../mirai-gikai-cursor-session-seeding/SKILL.md) | **初回一括**（メタデータ + コンテンツ） |
+| [data-collection](../mirai-gikai-cursor-data-collection/SKILL.md) | メタデータのみ |
+| **本スキル** | bill_contents のみ |
+
+```bash
+python3 scripts/enrich-all-r8-feb-bills.py
+```
+
+ロジック: `scripts/lib/bill_pdf_content.py`（seed と共有）
 
 ## Admin「AIコンテンツ補完」の動作
 

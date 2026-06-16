@@ -1,5 +1,7 @@
 # JSON スキーマ参考（mirai-gikai-lightfork）
 
+> **初回の定例会一括登録**（メタデータ + bill_contents）は [session-seeding](../mirai-gikai-cursor-session-seeding/SKILL.md) を参照。本資料は JSON スキーマの参考。
+
 ## CouncilSession
 
 ```json

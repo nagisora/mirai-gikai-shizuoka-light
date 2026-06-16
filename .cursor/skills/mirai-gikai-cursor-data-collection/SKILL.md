@@ -1,13 +1,13 @@
 ---
 name: mirai-gikai-cursor-data-collection
-description: Researches municipal council official sites and seeds mirai-gikai-lightfork JSON data (council sessions, factions, tags, bills, faction stances) without Admin AI collection. Use when setting up fork initial data, replacing Gemini/AI CLI collection, registering council/bill data, or when the user asks Cursor to do step 2 of the Fork procedure. Does NOT fill bill_contents — use mirai-gikai-cursor-bill-content-enrichment for that.
+description: Researches municipal council official sites and seeds mirai-gikai-lightfork JSON metadata (council sessions, factions, tags, bills, faction stances) without bill_contents. Use for partial updates—stances only, bill list without content, or amending existing sessions. For full new session registration including bill_contents, use mirai-gikai-cursor-session-seeding instead.
 ---
 
-# mirai-gikai Cursor データ収集・登録
+# mirai-gikai Cursor データ収集・登録（メタデータのみ）
 
-Admin の **AI 情報収集**（`admin/src/features/ai-collection/`）と同等の調査・登録を、Cursor エージェントが Gemini CLI なしで行う。
+Admin の **AI 情報収集**（`admin/src/features/ai-collection/`）相当。**議案一覧・賛否・ステータス**などメタデータのみ。
 
-**本スキルの範囲**: 議案一覧・名称・ステータス・会派賛否などメタデータの登録。**議案本文（要約・Markdown）は対象外**。空の `bill_contents` が正常。本文は [mirai-gikai-cursor-bill-content-enrichment](../mirai-gikai-cursor-bill-content-enrichment/SKILL.md)（Admin の「AIコンテンツ補完」相当）で後から埋める。
+> **新規定例会の初回登録**は [mirai-gikai-cursor-session-seeding](../mirai-gikai-cursor-session-seeding/SKILL.md) を使う（議案コンテンツ込みで一括）。本スキルは **部分更新** 向け。
 
 ## AI 情報収集がやっていること（対応関係）
 
@@ -126,7 +126,8 @@ DB (`FactionStance.type`): `for` | `against` | `neutral` 等。`absent` は **�
 - （会派名不一致、PDF 未取得など）
 
 ## 次のアクション
-- [ ] 議案コンテンツ補完 → [mirai-gikai-cursor-bill-content-enrichment](../mirai-gikai-cursor-bill-content-enrichment/SKILL.md)（Admin「AIコンテンツ補完」相当）
+- [ ] 初回登録なら → [session-seeding](../mirai-gikai-cursor-session-seeding/SKILL.md) で bill_contents も含めて完了
+- [ ] 本文だけ追加 → [bill-content-enrichment](../mirai-gikai-cursor-bill-content-enrichment/SKILL.md)
 - [ ] publish_status を published に変更
 ```
 

@@ -20,22 +20,22 @@
     {
       "id": "shizuoka-r8-feb-2026-bill-65-content-normal",
       "bill_id": "shizuoka-r8-feb-2026-bill-65",
-      "title": "静岡市基本構想について",
-      "summary": "",
-      "content": "",
+      "title": "基本構想",
+      "summary": "基本構想に関する議案。静岡市自治基本条例（平成17年静岡市条例第1号）第15条第1項の規定に基づき、静岡。",
+      "content": "## この議案は何？\n\n基本構想に関する議案です。\n\n## 内容\n\n静岡市自治基本条例（平成17年静岡市条例第1号）第15条第1項の規定に基づき、静岡\n市基本構想（令和4年12月16日策定）を廃止し、新たに静岡市基本構想を別冊のとおり定\nめる。\n令和8年2月20日提出\n静岡市長\n難 波 喬 司\n\n## いつ審議？\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議されました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru5r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
       "difficulty_level": "normal",
       "created_at": "2026-06-16T12:00:09Z",
-      "updated_at": "2026-06-16T12:00:09Z"
+      "updated_at": "2026-06-16T12:16:38Z"
     },
     {
       "id": "shizuoka-r8-feb-2026-bill-65-content-hard",
       "bill_id": "shizuoka-r8-feb-2026-bill-65",
       "title": "静岡市基本構想について",
-      "summary": "",
-      "content": "",
+      "summary": "静岡市基本構想について。静岡市自治基本条例（平成17年静岡市条例第1号）第15条第1項の規定に基づき、静岡。",
+      "content": "## 概要\n本議案は、市の基本構想または基本計画に関するもので、市議会の議決を求めるものである。\n\n## 議案説明（公式議案集より）\n\n静岡市自治基本条例（平成17年静岡市条例第1号）第15条第1項の規定に基づき、静岡\n市基本構想（令和4年12月16日策定）を廃止し、新たに静岡市基本構想を別冊のとおり定\nめる。\n令和8年2月20日提出\n静岡市長\n難 波 喬 司\n\n## 審議\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議された。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru5r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
       "difficulty_level": "hard",
       "created_at": "2026-06-16T12:00:09Z",
-      "updated_at": "2026-06-16T12:00:09Z"
+      "updated_at": "2026-06-16T12:16:38Z"
     }
   ],
   "faction_stances": [
@@ -113,5 +113,5 @@
     }
   ],
   "created_at": "2026-06-16T12:00:09Z",
-  "updated_at": "2026-06-16T12:00:09Z"
+  "updated_at": "2026-06-16T12:16:38Z"
 }

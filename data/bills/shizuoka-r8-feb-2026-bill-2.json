@@ -21,22 +21,22 @@
     {
       "id": "shizuoka-r8-feb-2026-bill-2-content-normal",
       "bill_id": "shizuoka-r8-feb-2026-bill-2",
-      "title": "静岡市教育委員会委員の任命について",
-      "summary": "",
-      "content": "",
+      "title": "静岡市の教育委員会メンバーを決める件",
+      "summary": "静岡市の教育委員会のメンバー（委員）を新しく決める議案です。教育長と一緒に、市の教育政策を考える役割があります。市議会の同意を得て任命します。",
+      "content": "## この議案は何？\n\n静岡市教育委員会の「委員」を新しく任命する議案です。教育委員会は、教育長と委員が一緒に市の教育を考えるチームです。\n\n## なぜ議会の同意が必要？\n\n委員の任命も、法律で市議会の同意が必要と定められています。\n\n## いつ審議？\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議され、同意されました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru1.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
       "difficulty_level": "normal",
       "created_at": "2026-06-16T12:00:09Z",
-      "updated_at": "2026-06-16T12:00:09Z"
+      "updated_at": "2026-06-16T12:13:05Z"
     },
     {
       "id": "shizuoka-r8-feb-2026-bill-2-content-hard",
       "bill_id": "shizuoka-r8-feb-2026-bill-2",
       "title": "静岡市教育委員会委員の任命について",
-      "summary": "",
-      "content": "",
+      "summary": "地方教育行政法第4条第2項に基づき、静岡市教育委員会委員の任命について市議会の同意を求める議案。教育委員会は教育長とあわせて市の教育行政を担う合議制の機関である。",
+      "content": "## 背景\n\n静岡市教育委員会は、地方教育行政法に基づく合議制機関で、教育長と委員で構成される。委員の任命は市長が行い、第4条第2項の規定により市議会の同意が必要である。\n\n## 内容\n\n令和8年2月9日提出の本議案は、教育委員会委員として新たな候補者1名の任命について同意を求めるものである。\n\n## 審議のポイント\n\n教育委員会の構成バランスや、候補者の適性が審議の中心となる。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru1.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
       "difficulty_level": "hard",
       "created_at": "2026-06-16T12:00:09Z",
-      "updated_at": "2026-06-16T12:00:09Z"
+      "updated_at": "2026-06-16T12:13:05Z"
     }
   ],
   "faction_stances": [
@@ -114,5 +114,5 @@
     }
   ],
   "created_at": "2026-06-16T12:00:09Z",
-  "updated_at": "2026-06-16T12:00:09Z"
+  "updated_at": "2026-06-16T12:13:05Z"
 }

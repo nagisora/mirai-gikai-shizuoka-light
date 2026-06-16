@@ -20,22 +20,22 @@
     {
       "id": "shizuoka-r8-feb-2026-bill-29-content-normal",
       "bill_id": "shizuoka-r8-feb-2026-bill-29",
-      "title": "静岡市事務分掌条例の一部改正について",
-      "summary": "",
-      "content": "",
+      "title": "事務分掌のルールを変える件",
+      "summary": "事務分掌のルールを変える件に関する議案。令和8年度の組織機構改編に伴い、組織の構成及び事務分掌を変更するため、。",
+      "content": "## この議案は何？\n\n事務分掌のルールを変える件に関する議案です。\n\n## 内容\n\n令和8年度の組織機構改編に伴い、組織の構成及び事務分掌を変更するため、\n所要の改正をするもので、地方自治法（条例の制定・改廃に関する規定）の規定により議会の\n議会の決裁を求めるものである。\n\n## いつ審議？\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議されました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
       "difficulty_level": "normal",
       "created_at": "2026-06-16T12:00:09Z",
-      "updated_at": "2026-06-16T12:00:09Z"
+      "updated_at": "2026-06-16T12:16:02Z"
     },
     {
       "id": "shizuoka-r8-feb-2026-bill-29-content-hard",
       "bill_id": "shizuoka-r8-feb-2026-bill-29",
       "title": "静岡市事務分掌条例の一部改正について",
-      "summary": "",
-      "content": "",
+      "summary": "静岡市事務分掌条例の一部改正について。令和8年度の組織機構改編に伴い、組織の構成及び事務分掌を変更するため、。",
+      "content": "## 概要\n本議案は、静岡市の条例を制定・改正または廃止するもので、市議会の議決を求めるものである。\n\n## 議案説明（公式議案集より）\n\n令和8年度の組織機構改編に伴い、組織の構成及び事務分掌を変更するため、\n所要の改正をするもので、地方自治法第96条第1項第1号の規定により議会の\n議決を求めるものである。\n\n## 審議\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議された。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
       "difficulty_level": "hard",
       "created_at": "2026-06-16T12:00:09Z",
-      "updated_at": "2026-06-16T12:00:09Z"
+      "updated_at": "2026-06-16T12:16:02Z"
     }
   ],
   "faction_stances": [
@@ -113,5 +113,5 @@
     }
   ],
   "created_at": "2026-06-16T12:00:09Z",
-  "updated_at": "2026-06-16T12:00:09Z"
+  "updated_at": "2026-06-16T12:16:02Z"
 }

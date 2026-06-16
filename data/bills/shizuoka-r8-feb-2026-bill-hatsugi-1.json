@@ -20,22 +20,22 @@
     {
       "id": "shizuoka-r8-feb-2026-bill-hatsugi-1-content-normal",
       "bill_id": "shizuoka-r8-feb-2026-bill-hatsugi-1",
-      "title": "発議第1号 静岡市議会委員会条例の一部改正について",
-      "summary": "",
-      "content": "",
+      "title": "発議第1号 静岡市議会委員会のルールを変える件",
+      "summary": "発議第1号 静岡市議会委員会のルールを変える件に関する議案。静岡市議会委員会条例の一部改正について。",
+      "content": "## この議案は何？\n\n発議第1号 静岡市議会委員会のルールを変える件に関する議案です。\n\n## 内容\n\n静岡市議会委員会条例の一部改正について。委員会の構成・運営に関する規定を改正する発議である。\n\n## いつ審議？\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議されました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru1.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
       "difficulty_level": "normal",
       "created_at": "2026-06-16T12:00:09Z",
-      "updated_at": "2026-06-16T12:00:09Z"
+      "updated_at": "2026-06-16T12:16:38Z"
     },
     {
       "id": "shizuoka-r8-feb-2026-bill-hatsugi-1-content-hard",
       "bill_id": "shizuoka-r8-feb-2026-bill-hatsugi-1",
       "title": "発議第1号 静岡市議会委員会条例の一部改正について",
-      "summary": "",
-      "content": "",
+      "summary": "発議第1号 静岡市議会委員会条例の一部改正について。静岡市議会委員会条例の一部改正について。",
+      "content": "## 概要\n本議案は、静岡市の条例を制定・改正または廃止するもので、市議会の議決を求めるものである。\n\n## 議案説明（公式議案集より）\n\n静岡市議会委員会条例の一部改正について。委員会の構成・運営に関する規定を改正する発議である。\n\n## 審議\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議された。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru1.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
       "difficulty_level": "hard",
       "created_at": "2026-06-16T12:00:09Z",
-      "updated_at": "2026-06-16T12:00:09Z"
+      "updated_at": "2026-06-16T12:16:38Z"
     }
   ],
   "faction_stances": [
@@ -113,5 +113,5 @@
     }
   ],
   "created_at": "2026-06-16T12:00:09Z",
-  "updated_at": "2026-06-16T12:00:09Z"
+  "updated_at": "2026-06-16T12:16:38Z"
 }

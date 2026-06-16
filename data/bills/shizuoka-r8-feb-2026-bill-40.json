@@ -20,22 +20,22 @@
     {
       "id": "shizuoka-r8-feb-2026-bill-40-content-normal",
       "bill_id": "shizuoka-r8-feb-2026-bill-40",
-      "title": "工事請負契約の変更について",
-      "summary": "",
-      "content": "",
+      "title": "工事請負の契約変更",
+      "summary": "工事請負の契約変更に関する議案。工事請負契約の変更について。",
+      "content": "## この議案は何？\n\n工事請負の契約変更に関する議案です。\n\n## 内容\n\n工事請負契約の変更について\n( 一 ) 静岡焼津線 ( 石部海上橋 ) 橋梁耐震補強補修工事の請負契約を変更するもの\nで、地方自治法第96条第1項第5号の規定により議会の議会の決裁を求めるものであ\nる。\n\n## いつ審議？\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議されました。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
       "difficulty_level": "normal",
       "created_at": "2026-06-16T12:00:09Z",
-      "updated_at": "2026-06-16T12:00:09Z"
+      "updated_at": "2026-06-16T12:16:02Z"
     },
     {
       "id": "shizuoka-r8-feb-2026-bill-40-content-hard",
       "bill_id": "shizuoka-r8-feb-2026-bill-40",
       "title": "工事請負契約の変更について",
-      "summary": "",
-      "content": "",
+      "summary": "工事請負契約の変更について。工事請負契約の変更について。",
+      "content": "## 概要\n本議案は、市が締結または変更する契約に関するもので、市議会の同意または報告が必要な事項である。\n\n## 議案説明（公式議案集より）\n\n工事請負契約の変更について\n( 一 ) 静岡焼津線 ( 石部海上橋 ) 橋梁耐震補強補修工事の請負契約を変更するもの\nで、地方自治法第96条第1項第5号の規定により議会の議決を求めるものであ\nる。\n\n## 審議\n\n令和8年2月定例会（2026年2月9日〜3月19日）で審議された。\n\n## 参照\n\n- https://www.city.shizuoka.lg.jp/documents/58011/2gatsumaru2r.pdf\n- https://www.city.shizuoka.lg.jp/gikai/s900188.html",
       "difficulty_level": "hard",
       "created_at": "2026-06-16T12:00:09Z",
-      "updated_at": "2026-06-16T12:00:09Z"
+      "updated_at": "2026-06-16T12:16:02Z"
     }
   ],
   "faction_stances": [
@@ -113,5 +113,5 @@
     }
   ],
   "created_at": "2026-06-16T12:00:09Z",
-  "updated_at": "2026-06-16T12:00:09Z"
+  "updated_at": "2026-06-16T12:16:02Z"
 }
